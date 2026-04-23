@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding - Build Wealth</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#efbf81",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#070402", // Deep black requested
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "glow": "0 0 40px -10px rgba(239, 191, 129, 0.3)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI if content overflows */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white antialiased font-display overflow-hidden selection:bg-primary selection:text-background-dark">
+<div class="relative flex h-screen w-full flex-col justify-between p-6 max-w-md mx-auto">
+<!-- Background Gradient Spot for Atmosphere -->
+<div class="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-primary/5 to-transparent pointer-events-none z-0"></div>
+<!-- Top Bar: Skip Button -->
+<header class="relative z-10 flex w-full items-center justify-end pt-2">
+<button class="group flex items-center justify-center px-4 py-2 rounded-full hover:bg-white/5 transition-colors">
+<span class="text-white/60 text-sm font-semibold tracking-wide group-hover:text-primary transition-colors">Skip</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="relative z-10 flex-1 flex flex-col items-center justify-center w-full gap-8">
+<!-- Hero Visual -->
+<div class="relative w-full max-w-[320px] aspect-square flex items-center justify-center">
+<!-- Decorative Glow Rings -->
+<div class="absolute inset-0 border border-primary/10 rounded-full scale-110"></div>
+<div class="absolute inset-0 border border-primary/5 rounded-full scale-125"></div>
+<!-- Main Image Container -->
+<div class="w-full h-full rounded-full overflow-hidden shadow-glow bg-[#1a1510] relative group">
+<!-- Inner shadow overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center opacity-90 transition-transform duration-700 group-hover:scale-105" data-alt="Illustration of diverse hands stacking gold coins together in a circle" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRK5f4BWbmnUFNJL-uYvq_ow7EBUy2-jVePRSSu332kuKtmRNv6-EPorK4anG7u3Pw7lqJerAustfWl9dScTh_gYsjUkXK9ZQMJACCuNhtaYM-Vk_wqXvB7K8YEb2xVamPa11WI6YizVFu-kNcn4HGgWXJ4W7dBnGKAnuutie6556-ODs2iAyFeA54X7gwq2TXGHT5TP6haBD6kJnbh89UCfHfS45iqPpLUvEDv1bdkGc8SUsGc65XoshyNIqA74dusSy83zqPlQ");'>
+</div>
+</div>
+<!-- Floating Badge Icon -->
+<div class="absolute -bottom-4 bg-background-dark border border-primary/20 rounded-full p-3 shadow-xl z-20">
+<span class="material-symbols-outlined text-primary text-3xl">savings</span>
+</div>
+</div>
+<!-- Typography Block -->
+<div class="flex flex-col gap-3 text-center w-full max-w-xs mx-auto mt-4">
+<h1 class="text-primary tracking-tight text-[32px] md:text-[36px] font-extrabold leading-[1.1]">
+                    Build wealth <br/> <span class="text-white">together</span>
+</h1>
+<p class="text-white/60 text-base font-normal leading-relaxed px-2">
+                    Say goodbye to spreadsheets. Automate contributions, track interest, and grow your community savings effortlessly.
+                </p>
+</div>
+</main>
+<!-- Footer: Indicators & Action -->
+<footer class="relative z-10 w-full flex flex-col gap-6 pb-4">
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-2">
+<div class="h-1.5 w-6 rounded-full bg-primary transition-all duration-300"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full bg-primary active:bg-[#e0b070] text-background-dark h-14 rounded-full font-bold text-lg flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-primary/20 transition-all duration-200 transform active:scale-[0.98]">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-xl font-bold">arrow_forward</span>
+</button>
+</footer>
+</div>
+</body></html>

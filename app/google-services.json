@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749807897730",
+    "project_id": "gudu-stokvel",
+    "storage_bucket": "gudu-stokvel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749807897730:android:e26349bf37fdb963eaf89b",
+        "android_client_info": {
+          "package_name": "com.lokaleza.gudustokvel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM8carhqHULe8l0H-4sHyagfw6nycosVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

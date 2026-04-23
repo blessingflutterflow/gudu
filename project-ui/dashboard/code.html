@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stokvel - Pool Overview</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#efbf81",
+                        "background-light": "#f8f7f6", // Keeping theme config but overriding in body for specific request
+                        "background-dark": "#070402", // Deep black as requested
+                        "surface-dark": "#1a1612",    // Slightly lighter for cards if needed
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "2xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "glow": "0 0 20px -5px rgba(239, 191, 129, 0.3)",
+                        "glow-strong": "0 0 30px -5px rgba(239, 191, 129, 0.5)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for horizontal scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white selection:bg-primary selection:text-background-dark">
+<div class="relative mx-auto flex h-full min-h-screen w-full max-w-md flex-col overflow-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- Background Ambient Glow -->
+<div class="fixed top-[-20%] right-[-10%] h-[400px] w-[400px] rounded-full bg-primary/10 blur-[100px] pointer-events-none z-0"></div>
+<!-- Header -->
+<header class="relative z-10 flex items-center justify-between p-6 pt-12 pb-4">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="h-12 w-12 rounded-full bg-cover bg-center border-2 border-primary/20" data-alt="Portrait of a smiling user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlKDtGeAOwBpkuxMNQ1NpRvv9pE26Q6yZEyIshGWhU6VM3Lp_aiZPGZ7pYZbBGw4v5ajCpltxOxCni6RfYDfG-PXPuWVKMeIhX-Ze1PwZ-nI1A5CI3-HWVMthgu7V6P-hlGyztQsoPVXZT1baa3rnJDs7JjABjcwUR28OWm2XO40nS_k0lwN9drMmkMH4uINui__gkjmZiGu37nek75sMXuSN2HnsobOX4zXfepppkYXn7Z_J3hgMOrxT0X435pgNDP7IQjDwDMQ");'></div>
+<div class="absolute bottom-0 right-0 h-3 w-3 rounded-full bg-green-500 border-2 border-background-dark"></div>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-400">Welcome back,</p>
+<h2 class="text-xl font-bold leading-tight text-white">Thabo</h2>
+</div>
+</div>
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-surface-dark border border-white/5 text-white hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined filled" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+</header>
+<!-- Main Content Scroll Area -->
+<main class="relative z-10 flex-1 overflow-y-auto pb-24 px-6 no-scrollbar">
+<!-- Hero Card: Total Pool Balance -->
+<div class="relative mt-4 mb-8 overflow-hidden rounded-2xl bg-gradient-to-br from-[#efbf81] via-[#dca460] to-[#b88648] p-8 shadow-glow-strong group transition-all hover:scale-[1.01]">
+<!-- Abstract Pattern Overlay -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, black 1px, transparent 0); background-size: 20px 20px;">
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<p class="mb-1 text-sm font-bold uppercase tracking-wider text-[#4a3721]">Total Pool Balance</p>
+<h1 class="mb-2 text-4xl font-extrabold tracking-tight text-[#211b12] sm:text-5xl">R 12,450.00</h1>
+<div class="flex items-center gap-1 rounded-full bg-[#211b12]/10 px-3 py-1 text-sm font-bold text-[#211b12]">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12% this month</span>
+</div>
+</div>
+<!-- Sparkline Graphic (CSS implementation) -->
+<div class="absolute bottom-0 left-0 right-0 h-16 opacity-20">
+<svg class="h-full w-full fill-[#211b12]" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0,25 L0,15 C10,12 20,18 30,10 C40,2 50,15 60,12 C70,9 80,5 90,8 C95,10 100,0 100,0 L100,25 Z"></path>
+</svg>
+</div>
+</div>
+<!-- Profile Stats Grid -->
+<div class="grid grid-cols-3 gap-3 mb-8">
+<!-- Active Members -->
+<div class="flex flex-col items-center justify-center rounded-2xl bg-surface-dark border border-white/5 p-4 text-center">
+<div class="mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">group</span>
+</div>
+<p class="text-xl font-bold text-white">8</p>
+<p class="text-xs text-gray-400">Members</p>
+</div>
+<!-- Next Repayment -->
+<div class="flex flex-col items-center justify-center rounded-2xl bg-surface-dark border border-white/5 p-4 text-center">
+<div class="mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+</div>
+<p class="text-xl font-bold text-white">24 Oct</p>
+<p class="text-xs text-gray-400">Next Payout</p>
+</div>
+<!-- Your Equity -->
+<div class="flex flex-col items-center justify-center rounded-2xl bg-surface-dark border border-white/5 p-4 text-center">
+<div class="mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">pie_chart</span>
+</div>
+<p class="text-xl font-bold text-white">16%</p>
+<p class="text-xs text-gray-400">Your Share</p>
+</div>
+</div>
+<!-- Action Buttons Group -->
+<div class="mb-10 flex flex-col gap-3">
+<div class="grid grid-cols-2 gap-3">
+<button class="group relative flex items-center justify-center gap-2 overflow-hidden rounded-full bg-primary px-6 py-4 text-background-dark shadow-glow transition-all active:scale-95">
+<span class="material-symbols-outlined text-xl font-bold">add</span>
+<span class="font-bold">Contribute</span>
+<div class="absolute inset-0 bg-white opacity-0 transition-opacity group-hover:opacity-20"></div>
+</button>
+<button class="group flex items-center justify-center gap-2 rounded-full border border-white/10 bg-surface-dark px-6 py-4 text-white transition-all hover:bg-white/5 active:scale-95">
+<span class="material-symbols-outlined text-xl text-primary">arrow_outward</span>
+<span class="font-bold">Withdraw</span>
+</button>
+</div>
+<button class="group flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-transparent px-6 py-3 text-gray-400 transition-all hover:bg-white/5 active:scale-95">
+<span class="material-symbols-outlined text-lg">history</span>
+<span class="text-sm font-medium">View detailed history</span>
+</button>
+</div>
+<!-- Recent Activity Header -->
+<div class="mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold text-white">Recent Activity</h3>
+<button class="text-xs font-bold text-primary hover:text-primary/80">See all</button>
+</div>
+<!-- Recent Activity List -->
+<div class="flex flex-col gap-4">
+<!-- Item 1 -->
+<div class="flex items-center gap-4 rounded-2xl bg-surface-dark p-4 border border-white/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-green-400">
+<span class="material-symbols-outlined">arrow_downward</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">Deposit Received</p>
+<p class="text-xs text-gray-400">From Thabo Mbeki</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-white">+ R 500.00</p>
+<p class="text-xs text-gray-500">Today, 10:23 AM</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-4 rounded-2xl bg-surface-dark p-4 border border-white/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">Interest Added</p>
+<p class="text-xs text-gray-400">Monthly Yield</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-white">+ R 125.40</p>
+<p class="text-xs text-gray-500">Yesterday</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-4 rounded-2xl bg-surface-dark p-4 border border-white/5">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-red-500/10 text-red-400">
+<span class="material-symbols-outlined">arrow_upward</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">Withdrawal</p>
+<p class="text-xs text-gray-400">Requested by Lerato</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-white">- R 2,000.00</p>
+<p class="text-xs text-gray-500">22 Oct</p>
+</div>
+</div>
+</div>
+<!-- Spacer for bottom padding -->
+<div class="h-8"></div>
+</main>
+<!-- Floating decorative elements for style -->
+<div class="pointer-events-none fixed bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-background-dark to-transparent z-20"></div>
+</div>
+</body></html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stokvel Login</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#efbf81",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#070402", // Deep Black as requested
+                        "surface-dark": "#16120e",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem", 
+                        "lg": "1.5rem", 
+                        "xl": "2rem", 
+                        "2xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "glow": "0 0 20px -5px rgba(239, 191, 129, 0.3)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased selection:bg-primary selection:text-background-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-hidden text-slate-900 dark:text-white">
+<!-- Background Elements -->
+<div class="absolute -top-[20%] -right-[20%] w-[80%] h-[60%] rounded-full bg-primary/5 blur-[100px] pointer-events-none"></div>
+<div class="absolute top-[30%] -left-[20%] w-[60%] h-[40%] rounded-full bg-primary/5 blur-[80px] pointer-events-none"></div>
+<!-- Header -->
+<div class="flex items-center justify-between p-6 pt-8 z-10">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/10 border border-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">savings</span>
+</div>
+<span class="text-lg font-bold tracking-tight text-white">Stokvel</span>
+</div>
+<!-- Optional Top Right Action -->
+<button class="text-white/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+<main class="flex-1 flex flex-col px-6 pb-8 z-10">
+<!-- Hero Text -->
+<div class="mt-4 mb-8">
+<h1 class="text-4xl md:text-5xl font-bold leading-[1.1] tracking-tight text-white mb-3">
+                    Let's get your <br/>
+<span class="text-primary">money moving.</span>
+</h1>
+<p class="text-white/60 text-base md:text-lg leading-relaxed max-w-sm">
+                    Enter your details to track, save, and grow your wealth together.
+                </p>
+</div>
+<!-- Main Input Form -->
+<div class="flex flex-col gap-5 w-full max-w-md mx-auto">
+<div class="relative group">
+<label class="block text-sm font-medium text-white/80 mb-2 pl-4">Phone number or Email</label>
+<div class="relative flex items-center">
+<input class="peer w-full h-16 pl-6 pr-4 rounded-full bg-white/5 border border-white/10 text-white placeholder:text-white/20 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="e.g. 082 123 4567" type="text"/>
+<span class="absolute right-5 text-white/20 peer-focus:text-primary transition-colors material-symbols-outlined pointer-events-none">
+                            contact_page
+                        </span>
+</div>
+</div>
+<button class="flex items-center justify-center w-full h-16 rounded-full bg-primary text-background-dark text-lg font-bold shadow-glow hover:bg-white hover:scale-[1.01] active:scale-[0.98] transition-all duration-200">
+                    Continue Securely
+                    <span class="material-symbols-outlined ml-2 text-xl">arrow_forward</span>
+</button>
+</div>
+<!-- Divider -->
+<div class="flex items-center gap-4 my-8 w-full max-w-md mx-auto">
+<div class="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+<span class="text-xs font-medium uppercase tracking-widest text-white/40">Or start new</span>
+<div class="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+</div>
+<!-- Action Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-md mx-auto">
+<!-- Join Card -->
+<button class="group relative flex flex-col items-start p-5 rounded-2xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300 text-left overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="flex items-center justify-between w-full mb-3">
+<div class="size-10 rounded-full bg-white/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<span class="material-symbols-outlined text-white/20 group-hover:text-primary transition-colors -rotate-45 group-hover:rotate-0">arrow_outward</span>
+</div>
+<h3 class="text-white font-bold text-lg leading-tight mb-1 relative z-10">Join a Stokvel</h3>
+<p class="text-white/50 text-sm leading-snug relative z-10">Got an invite code? Enter here.</p>
+</button>
+<!-- Create Card -->
+<button class="group relative flex flex-col items-start p-5 rounded-2xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300 text-left overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="flex items-center justify-between w-full mb-3">
+<div class="size-10 rounded-full bg-white/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300">
+<span class="material-symbols-outlined">add_circle</span>
+</div>
+<span class="material-symbols-outlined text-white/20 group-hover:text-primary transition-colors -rotate-45 group-hover:rotate-0">arrow_outward</span>
+</div>
+<h3 class="text-white font-bold text-lg leading-tight mb-1 relative z-10">Start a Stokvel</h3>
+<p class="text-white/50 text-sm leading-snug relative z-10">Be the admin and manage funds.</p>
+</button>
+</div>
+</main>
+<!-- Footer Note -->
+<footer class="p-6 text-center">
+<p class="text-white/30 text-xs">
+                By continuing, you agree to our <a class="text-primary/70 hover:text-primary underline decoration-primary/30 underline-offset-2" href="#">Terms</a> and <a class="text-primary/70 hover:text-primary underline decoration-primary/30 underline-offset-2" href="#">Privacy Policy</a>.
+            </p>
+</footer>
+</div>
+</body></html>
